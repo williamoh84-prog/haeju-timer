@@ -1,5 +1,5 @@
 /* 해주의 타이머 — 오프라인 캐시 */
-const CACHE = "haeju-timer-v1";
+const CACHE = "haeju-timer-v2";
 const ASSETS = [
   "./",
   "./index.html",
