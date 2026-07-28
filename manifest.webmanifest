@@ -1,0 +1,17 @@
+{
+  "name": "해주의 타이머",
+  "short_name": "해주타이머",
+  "description": "해주가 보면서 배우는 시간 친구 — 아날로그 시계와 타이머",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFE1EF",
+  "theme_color": "#FFE1EF",
+  "lang": "ko",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
