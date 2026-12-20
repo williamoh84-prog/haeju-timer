@@ -1,0 +1,631 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		003796000748A2002937B7D4 /* bell_doremi.wav in Resources */ = {isa = PBXBuildFile; fileRef = BFF2918E7C04B38A8D9E39F8 /* bell_doremi.wav */; };
+		079C360C5CE1EA990D625455 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B578AF96B46945C62A3B1925 /* Assets.xcassets */; };
+		0DC11BC3AA4DE86A3DAB4F38 /* TimerIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B37034072CE0E930A0ECA06 /* TimerIntents.swift */; };
+		2F88604027FF2268CE02CDB0 /* TimerIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B37034072CE0E930A0ECA06 /* TimerIntents.swift */; };
+		37EA53DADB06BEA4AB770B6C /* AudioPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A2830CDFCB4FC03A42523B6 /* AudioPreview.swift */; };
+		3DDA77AE83C93797E2AD8BF3 /* HaejuLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 138DEF3F1A4FD450BC35F842 /* HaejuLiveActivity.swift */; };
+		499FB8291867BE50D1CBFB43 /* HaejuMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44DDC5AB22C2AC078C48076D /* HaejuMetadata.swift */; };
+		53F05370547A05DA23650F2E /* end_tidy.wav in Resources */ = {isa = PBXBuildFile; fileRef = 83960D182F68299F73556ACD /* end_tidy.wav */; };
+		57CA81A450A53D1D8DF19879 /* Catalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = F63830A30189E300A0F956EE /* Catalog.swift */; };
+		5E9DD0D588837212B3524A1E /* TimerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C0AA1C71DEB8E3ABD97ACC7 /* TimerStore.swift */; };
+		69EDD1AD9596A7B1DD08EA16 /* Mascot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F8AD9D99F0A176A71C37880 /* Mascot.swift */; };
+		7F41AED151CE1E01388EAECF /* HaejuMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44DDC5AB22C2AC078C48076D /* HaejuMetadata.swift */; };
+		9674CFD512E644863B3811B9 /* bell_sparkle.wav in Resources */ = {isa = PBXBuildFile; fileRef = FBDB4ED7C1519DA8893DEF8D /* bell_sparkle.wav */; };
+		ACFD29A3A919AD75E1DDDAD5 /* bell_xylo.wav in Resources */ = {isa = PBXBuildFile; fileRef = 9760A6956460201EBC9227DD /* bell_xylo.wav */; };
+		AD24DABC18716168C72252A9 /* end_brush.wav in Resources */ = {isa = PBXBuildFile; fileRef = 38F957A6A4681C0C0E5B3943 /* end_brush.wav */; };
+		B8BF5125FF256E11D7E5C5BA /* HaejuWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50BF39F83E18EAE6842A642F /* HaejuWidgetBundle.swift */; };
+		BE1D39CB913EA9CB07513512 /* AlarmLogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE6661189019D989776ABCB4 /* AlarmLogicTests.swift */; };
+		C4822D1F528F417E493B10E4 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 135ED92194A929E1E529BF9E /* Theme.swift */; };
+		CEAF69E48B489676857A085E /* DialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D150296B726B3AD973BE4F9 /* DialView.swift */; };
+		D07BFDD9F8F8662C9DE91A6A /* end_meal.wav in Resources */ = {isa = PBXBuildFile; fileRef = 63AD1038E06EFB9E05449566 /* end_meal.wav */; };
+		D1C6BE70E92F88FFEE404272 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 135ED92194A929E1E529BF9E /* Theme.swift */; };
+		DA73A66A1EA0F60DFD93522D /* HaejuWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 3A34DA2CA986C67A860143BF /* HaejuWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DF6F9300B6B556DEAE117732 /* PresetWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 809D8260E8DE6C805BE9C83A /* PresetWidget.swift */; };
+		DFB346A50D63804643A8CFA0 /* CatalogTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8DD8574ADE40E099457513D /* CatalogTests.swift */; };
+		E2FCFC28EE2C81FFD647AA52 /* Mascot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F8AD9D99F0A176A71C37880 /* Mascot.swift */; };
+		E77C4E55A59032542B5BE747 /* end_wash.wav in Resources */ = {isa = PBXBuildFile; fileRef = 28ADA6873577B578BA42EE54 /* end_wash.wav */; };
+		F40310CA7A5DB7E324DF370B /* HaejuTimerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B653B42A46E089F1C17106E5 /* HaejuTimerApp.swift */; };
+		F505D165713BC5FE6A4C681C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5630DA729940DB41678CC02 /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8C1F66DF360F37C75A17540B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1B68DD93AFDB23AA2790898D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 57F8E002F0095C88ACB6733E;
+			remoteInfo = HaejuTimer;
+		};
+		E24469C411783491E064E834 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1B68DD93AFDB23AA2790898D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0164DF134C5B4EB97AA0F859;
+			remoteInfo = HaejuWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		53CC87269E6AA08B7181B58C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				DA73A66A1EA0F60DFD93522D /* HaejuWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0D150296B726B3AD973BE4F9 /* DialView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DialView.swift; sourceTree = "<group>"; };
+		135ED92194A929E1E529BF9E /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		138DEF3F1A4FD450BC35F842 /* HaejuLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HaejuLiveActivity.swift; sourceTree = "<group>"; };
+		1C0AA1C71DEB8E3ABD97ACC7 /* TimerStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerStore.swift; sourceTree = "<group>"; };
+		28ADA6873577B578BA42EE54 /* end_wash.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = end_wash.wav; sourceTree = "<group>"; };
+		38F957A6A4681C0C0E5B3943 /* end_brush.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = end_brush.wav; sourceTree = "<group>"; };
+		3A34DA2CA986C67A860143BF /* HaejuWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = HaejuWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		44DDC5AB22C2AC078C48076D /* HaejuMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HaejuMetadata.swift; sourceTree = "<group>"; };
+		4B37034072CE0E930A0ECA06 /* TimerIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerIntents.swift; sourceTree = "<group>"; };
+		50BF39F83E18EAE6842A642F /* HaejuWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HaejuWidgetBundle.swift; sourceTree = "<group>"; };
+		5A2830CDFCB4FC03A42523B6 /* AudioPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPreview.swift; sourceTree = "<group>"; };
+		63AD1038E06EFB9E05449566 /* end_meal.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = end_meal.wav; sourceTree = "<group>"; };
+		65DB1AB9645120E13AEB02F4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		809D8260E8DE6C805BE9C83A /* PresetWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetWidget.swift; sourceTree = "<group>"; };
+		83960D182F68299F73556ACD /* end_tidy.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = end_tidy.wav; sourceTree = "<group>"; };
+		9760A6956460201EBC9227DD /* bell_xylo.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = bell_xylo.wav; sourceTree = "<group>"; };
+		9F8AD9D99F0A176A71C37880 /* Mascot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mascot.swift; sourceTree = "<group>"; };
+		A5630DA729940DB41678CC02 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B578AF96B46945C62A3B1925 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B653B42A46E089F1C17106E5 /* HaejuTimerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HaejuTimerApp.swift; sourceTree = "<group>"; };
+		BFF2918E7C04B38A8D9E39F8 /* bell_doremi.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = bell_doremi.wav; sourceTree = "<group>"; };
+		CE6661189019D989776ABCB4 /* AlarmLogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmLogicTests.swift; sourceTree = "<group>"; };
+		E1415B9CD5258B30BE9DA5EC /* HaejuTimerTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HaejuTimerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E68B692E0254C460CF9FE14F /* HaejuTimer.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HaejuTimer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F63830A30189E300A0F956EE /* Catalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Catalog.swift; sourceTree = "<group>"; };
+		F6B159CDC1BD6B671B62CACC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F8DD8574ADE40E099457513D /* CatalogTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatalogTests.swift; sourceTree = "<group>"; };
+		FBDB4ED7C1519DA8893DEF8D /* bell_sparkle.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = bell_sparkle.wav; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		50C38D57A603E004F5056561 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E68B692E0254C460CF9FE14F /* HaejuTimer.app */,
+				E1415B9CD5258B30BE9DA5EC /* HaejuTimerTests.xctest */,
+				3A34DA2CA986C67A860143BF /* HaejuWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6D723399F1C6F66138896A53 /* HaejuTimerTests */ = {
+			isa = PBXGroup;
+			children = (
+				CE6661189019D989776ABCB4 /* AlarmLogicTests.swift */,
+				F8DD8574ADE40E099457513D /* CatalogTests.swift */,
+			);
+			path = HaejuTimerTests;
+			sourceTree = "<group>";
+		};
+		6ED6D78AFAA8755F51BD7188 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BFF2918E7C04B38A8D9E39F8 /* bell_doremi.wav */,
+				FBDB4ED7C1519DA8893DEF8D /* bell_sparkle.wav */,
+				9760A6956460201EBC9227DD /* bell_xylo.wav */,
+				38F957A6A4681C0C0E5B3943 /* end_brush.wav */,
+				63AD1038E06EFB9E05449566 /* end_meal.wav */,
+				83960D182F68299F73556ACD /* end_tidy.wav */,
+				28ADA6873577B578BA42EE54 /* end_wash.wav */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B63A8D4210B9068188F0C606 /* HaejuWidget */ = {
+			isa = PBXGroup;
+			children = (
+				138DEF3F1A4FD450BC35F842 /* HaejuLiveActivity.swift */,
+				50BF39F83E18EAE6842A642F /* HaejuWidgetBundle.swift */,
+				65DB1AB9645120E13AEB02F4 /* Info.plist */,
+				809D8260E8DE6C805BE9C83A /* PresetWidget.swift */,
+			);
+			path = HaejuWidget;
+			sourceTree = "<group>";
+		};
+		B8EB212EB2DAED3827CB8E50 = {
+			isa = PBXGroup;
+			children = (
+				FFE6A9152AC1D1A7E2725795 /* HaejuTimer */,
+				6D723399F1C6F66138896A53 /* HaejuTimerTests */,
+				B63A8D4210B9068188F0C606 /* HaejuWidget */,
+				EC2A1EE2D3B55E4079E3A8B5 /* Shared */,
+				50C38D57A603E004F5056561 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EC2A1EE2D3B55E4079E3A8B5 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				44DDC5AB22C2AC078C48076D /* HaejuMetadata.swift */,
+				9F8AD9D99F0A176A71C37880 /* Mascot.swift */,
+				135ED92194A929E1E529BF9E /* Theme.swift */,
+				4B37034072CE0E930A0ECA06 /* TimerIntents.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		FFE6A9152AC1D1A7E2725795 /* HaejuTimer */ = {
+			isa = PBXGroup;
+			children = (
+				B578AF96B46945C62A3B1925 /* Assets.xcassets */,
+				5A2830CDFCB4FC03A42523B6 /* AudioPreview.swift */,
+				F63830A30189E300A0F956EE /* Catalog.swift */,
+				A5630DA729940DB41678CC02 /* ContentView.swift */,
+				0D150296B726B3AD973BE4F9 /* DialView.swift */,
+				B653B42A46E089F1C17106E5 /* HaejuTimerApp.swift */,
+				F6B159CDC1BD6B671B62CACC /* Info.plist */,
+				1C0AA1C71DEB8E3ABD97ACC7 /* TimerStore.swift */,
+				6ED6D78AFAA8755F51BD7188 /* Resources */,
+			);
+			path = HaejuTimer;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0164DF134C5B4EB97AA0F859 /* HaejuWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DA6D58023AC17573F701E5DD /* Build configuration list for PBXNativeTarget "HaejuWidget" */;
+			buildPhases = (
+				87D300283655BF6BE0C6B8F8 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HaejuWidget;
+			packageProductDependencies = (
+			);
+			productName = HaejuWidget;
+			productReference = 3A34DA2CA986C67A860143BF /* HaejuWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		57F8E002F0095C88ACB6733E /* HaejuTimer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 89FB41A2AC1004200C00CE62 /* Build configuration list for PBXNativeTarget "HaejuTimer" */;
+			buildPhases = (
+				94E6E82C0C40A7BBF62308A5 /* Sources */,
+				DF6EA9D603A5199976DF37E1 /* Resources */,
+				53CC87269E6AA08B7181B58C /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA61B3F01763E58C44F3EC66 /* PBXTargetDependency */,
+			);
+			name = HaejuTimer;
+			packageProductDependencies = (
+			);
+			productName = HaejuTimer;
+			productReference = E68B692E0254C460CF9FE14F /* HaejuTimer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		918C5BAF8560942457BFDBDE /* HaejuTimerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4B7478E2C1EE0B265AD52518 /* Build configuration list for PBXNativeTarget "HaejuTimerTests" */;
+			buildPhases = (
+				5487809D4E535A1C2AD5A853 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				26A6F12CC46AFBDE68990C5A /* PBXTargetDependency */,
+			);
+			name = HaejuTimerTests;
+			packageProductDependencies = (
+			);
+			productName = HaejuTimerTests;
+			productReference = E1415B9CD5258B30BE9DA5EC /* HaejuTimerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1B68DD93AFDB23AA2790898D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					0164DF134C5B4EB97AA0F859 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					57F8E002F0095C88ACB6733E = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					918C5BAF8560942457BFDBDE = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 0B9AAD0E01F74AEF7291B66C /* Build configuration list for PBXProject "HaejuTimer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B8EB212EB2DAED3827CB8E50;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 50C38D57A603E004F5056561 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				57F8E002F0095C88ACB6733E /* HaejuTimer */,
+				0164DF134C5B4EB97AA0F859 /* HaejuWidget */,
+				918C5BAF8560942457BFDBDE /* HaejuTimerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DF6EA9D603A5199976DF37E1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				079C360C5CE1EA990D625455 /* Assets.xcassets in Resources */,
+				003796000748A2002937B7D4 /* bell_doremi.wav in Resources */,
+				9674CFD512E644863B3811B9 /* bell_sparkle.wav in Resources */,
+				ACFD29A3A919AD75E1DDDAD5 /* bell_xylo.wav in Resources */,
+				AD24DABC18716168C72252A9 /* end_brush.wav in Resources */,
+				D07BFDD9F8F8662C9DE91A6A /* end_meal.wav in Resources */,
+				53F05370547A05DA23650F2E /* end_tidy.wav in Resources */,
+				E77C4E55A59032542B5BE747 /* end_wash.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5487809D4E535A1C2AD5A853 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE1D39CB913EA9CB07513512 /* AlarmLogicTests.swift in Sources */,
+				DFB346A50D63804643A8CFA0 /* CatalogTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		87D300283655BF6BE0C6B8F8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3DDA77AE83C93797E2AD8BF3 /* HaejuLiveActivity.swift in Sources */,
+				499FB8291867BE50D1CBFB43 /* HaejuMetadata.swift in Sources */,
+				B8BF5125FF256E11D7E5C5BA /* HaejuWidgetBundle.swift in Sources */,
+				E2FCFC28EE2C81FFD647AA52 /* Mascot.swift in Sources */,
+				DF6F9300B6B556DEAE117732 /* PresetWidget.swift in Sources */,
+				C4822D1F528F417E493B10E4 /* Theme.swift in Sources */,
+				0DC11BC3AA4DE86A3DAB4F38 /* TimerIntents.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		94E6E82C0C40A7BBF62308A5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				37EA53DADB06BEA4AB770B6C /* AudioPreview.swift in Sources */,
+				57CA81A450A53D1D8DF19879 /* Catalog.swift in Sources */,
+				F505D165713BC5FE6A4C681C /* ContentView.swift in Sources */,
+				CEAF69E48B489676857A085E /* DialView.swift in Sources */,
+				7F41AED151CE1E01388EAECF /* HaejuMetadata.swift in Sources */,
+				F40310CA7A5DB7E324DF370B /* HaejuTimerApp.swift in Sources */,
+				69EDD1AD9596A7B1DD08EA16 /* Mascot.swift in Sources */,
+				D1C6BE70E92F88FFEE404272 /* Theme.swift in Sources */,
+				2F88604027FF2268CE02CDB0 /* TimerIntents.swift in Sources */,
+				5E9DD0D588837212B3524A1E /* TimerStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		26A6F12CC46AFBDE68990C5A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 57F8E002F0095C88ACB6733E /* HaejuTimer */;
+			targetProxy = 8C1F66DF360F37C75A17540B /* PBXContainerItemProxy */;
+		};
+		AA61B3F01763E58C44F3EC66 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0164DF134C5B4EB97AA0F859 /* HaejuWidget */;
+			targetProxy = E24469C411783491E064E834 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3B542F5CC13D68AE17AA3FA1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = HaejuWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = kr.haeju.timer.widget;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4657659677DDE47AAD45C1CE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 3;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA20BA718E70C4FCEAB4312C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = HaejuTimer/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = kr.haeju.timer;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C01A298D526CBBF44D31D3CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = kr.haeju.timer.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HaejuTimer.app/HaejuTimer";
+			};
+			name = Release;
+		};
+		D8846FA55D3956B4B9C304FC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = HaejuWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = kr.haeju.timer.widget;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D9473DA0431C2152820B3A31 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 3;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F2FD3D19D97401EAEDE6DEBE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = kr.haeju.timer.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HaejuTimer.app/HaejuTimer";
+			};
+			name = Debug;
+		};
+		F3F9458065685C5ED1CF6A6C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = HaejuTimer/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = kr.haeju.timer;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0B9AAD0E01F74AEF7291B66C /* Build configuration list for PBXProject "HaejuTimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4657659677DDE47AAD45C1CE /* Debug */,
+				D9473DA0431C2152820B3A31 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4B7478E2C1EE0B265AD52518 /* Build configuration list for PBXNativeTarget "HaejuTimerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F2FD3D19D97401EAEDE6DEBE /* Debug */,
+				C01A298D526CBBF44D31D3CB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		89FB41A2AC1004200C00CE62 /* Build configuration list for PBXNativeTarget "HaejuTimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F3F9458065685C5ED1CF6A6C /* Debug */,
+				AA20BA718E70C4FCEAB4312C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DA6D58023AC17573F701E5DD /* Build configuration list for PBXNativeTarget "HaejuWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8846FA55D3956B4B9C304FC /* Debug */,
+				3B542F5CC13D68AE17AA3FA1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1B68DD93AFDB23AA2790898D /* Project object */;
+}

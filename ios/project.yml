@@ -1,0 +1,83 @@
+name: HaejuTimer
+options:
+  bundleIdPrefix: kr.haeju
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: ""          # Xcode > Signing & Capabilities 에서 본인 팀 선택
+    MARKETING_VERSION: "1.2"
+    CURRENT_PROJECT_VERSION: "3"
+    TARGETED_DEVICE_FAMILY: "1,2"
+targets:
+  HaejuTimer:
+    type: application
+    platform: iOS
+    sources:
+      - HaejuTimer
+      - Shared
+    info:
+      path: HaejuTimer/Info.plist
+      properties:
+        CFBundleDisplayName: 해주의 타이머
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        NSAlarmKitUsageDescription: 타이머가 끝나거나 약속한 시간이 되면 무음 모드에서도 종을 울려요.
+        NSSupportsLiveActivities: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: kr.haeju.timer
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    dependencies:
+      - target: HaejuWidget
+  HaejuWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - HaejuWidget
+      - Shared
+    info:
+      path: HaejuWidget/Info.plist
+      properties:
+        CFBundleDisplayName: 해주의 타이머
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: kr.haeju.timer.widget
+        # 위젯 쪽에서는 앱 전용 코드(TimerStore)를 빼고 컴파일
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: $(inherited) WIDGET_EXTENSION
+  HaejuTimerTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - HaejuTimerTests
+    dependencies:
+      - target: HaejuTimer
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: kr.haeju.timer.tests
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/HaejuTimer.app/HaejuTimer"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+schemes:
+  HaejuTimer:
+    build:
+      targets:
+        HaejuTimer: all
+    test:
+      targets:
+        - HaejuTimerTests
